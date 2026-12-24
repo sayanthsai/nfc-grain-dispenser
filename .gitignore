@@ -1,0 +1,8 @@
+build/
+*.bin
+*.elf
+*.hex
+secrets.h
+arduino_secrets.h
+.DS_Store
+Thumbs.db
